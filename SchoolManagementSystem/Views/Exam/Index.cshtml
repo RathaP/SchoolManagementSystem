@@ -1,0 +1,134 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8">
+    <title>Create Exam</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+
+        <style>
+
+                body {
+                    background: #f4f6fb;
+                    font-family: Segoe UI;
+                }
+
+                .sidebar {
+                    width: 230px;
+                    height: 100vh;
+                    background: white;
+                    position: fixed;
+                    border-right: 1px solid #e6e8ef;
+                }
+
+                .logo {
+                    font-size: 20px;
+                    font-weight: 600;
+                    padding: 20px;
+                }
+
+                .menu a {
+                    display: block;
+                    padding: 12px 20px;
+                    text-decoration: none;
+                    color: #555;
+                }
+
+                    .menu a.active {
+                        background: #e8f0ff;
+                        color: #3b82f6;
+                        border-radius: 8px;
+                        margin: 5px 10px;
+                    }
+
+                .main {
+                    margin-left: 240px;
+                    padding: 30px;
+                }
+
+                .card-box {
+                    background: white;
+                    padding: 25px;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+                }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <div class="sidebar">
+
+            <div class="logo">🎓 Edu E4</div>
+
+            <div class="menu">
+                <a href="/Dashboard">Dashboard</a>
+                <a href="/Attendance">Manage Attendance</a>
+                <a class="active">Create Exams</a>
+                <a href="/Student/List">View Student List</a>
+            </div>
+
+        </div>
+
+        <div class="main">
+
+            <h4 class="mb-4">Create Exam</h4>
+
+            <div class="card-box">
+
+                <form>
+
+                    <div class="row mb-3">
+
+                        <div class="col-md-6">
+                            <label>Exam Title</label>
+                            <input type="text" class="form-control">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Exam Date</label>
+                            <input type="date" class="form-control">
+                        </div>
+
+                    </div>
+
+                    <div class="row mb-3">
+
+                        <div class="col-md-6">
+                            <label>Subject</label>
+                            <select class="form-select">
+                                <option>Mathematics</option>
+                                <option>Science</option>
+                                <option>History</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label>Duration (Minutes)</label>
+                            <input type="number" class="form-control">
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Description</label>
+                        <textarea class="form-control"></textarea>
+                    </div>
+
+                    <button class="btn btn-primary">Create Exam</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </body>
+</html>

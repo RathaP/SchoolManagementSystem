@@ -1,0 +1,227 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8">
+    <title>Manage Attendance</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+
+        <style>
+
+                body {
+                    background: #f4f6fb;
+                    font-family: Segoe UI;
+                }
+
+                .sidebar {
+                    width: 230px;
+                    height: 100vh;
+                    background: #fff;
+                    position: fixed;
+                    border-right: 1px solid #e6e8ef;
+                }
+
+                .logo {
+                    font-weight: 600;
+                    font-size: 20px;
+                    padding: 20px;
+                }
+
+                .menu a {
+                    display: block;
+                    padding: 12px 20px;
+                    text-decoration: none;
+                    color: #555;
+                }
+
+                    .menu a.active {
+                        background: #e8f0ff;
+                        color: #3b82f6;
+                        border-radius: 8px;
+                        margin: 5px 10px;
+                    }
+
+                    .menu a:hover {
+                        background: #f1f4ff;
+                        border-radius: 8px;
+                        margin: 5px 10px;
+                    }
+
+                .main {
+                    margin-left: 240px;
+                    padding: 25px;
+                }
+
+                .card-box {
+                    background: white;
+                    padding: 18px;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+                }
+
+                .table-box {
+                    background: white;
+                    padding: 20px;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+                }
+
+                .present-btn {
+                    background: #d4f5e9;
+                    color: #2e8b57;
+                    border: none;
+                    padding: 5px 12px;
+                    border-radius: 6px;
+                }
+
+                .absent-btn {
+                    background: #fde2e2;
+                    color: #d33;
+                    border: none;
+                    padding: 5px 12px;
+                    border-radius: 6px;
+                }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+                🎓 Edu E4
+            </div>
+
+            <div class="menu">
+
+                <a href="/Dashboard">Dashboard</a>
+                <a class="active">Manage Attendance</a>
+                <a href="/Exam">Create Exams</a>
+                <a href="Dashboard">Upload Scores</a>
+                <a>Create/Grade Assignments</a>
+                <a>View Student List</a>
+
+            </div>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <h4 class="mb-4">Manage Attendance</h4>
+
+            <div class="row mb-4">
+
+                <div class="col-md-3">
+                    <div class="card-box">
+                        <h6>Average Attendance</h6>
+                        <h3>88%</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card-box">
+                        <h6>Total Absent Day</h6>
+                        <h3>5 Days</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card-box">
+                        <select class="form-select">
+                            <option>Select Class: Mathematics</option>
+                            <option>Science</option>
+                            <option>History</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Student Table -->
+
+            <div class="table-box">
+
+                <h6 class="mb-3">Student Attendance List</h6>
+
+                <table class="table">
+
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Date</th>
+                            <th>Attendance</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>John Clark</td>
+                            <td>04/12/2026</td>
+                            <td>
+                                <button class="present-btn">Present</button>
+                                <button class="absent-btn">Absent</button>
+                            </td>
+                            <td>
+                                <button class="btn btn-primary btn-sm">Save</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Sarah Brown</td>
+                            <td>04/12/2026</td>
+                            <td>
+                                <button class="present-btn">Present</button>
+                                <button class="absent-btn">Absent</button>
+                            </td>
+                            <td>
+                                <button class="btn btn-primary btn-sm">Save</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Emma Davis</td>
+                            <td>04/12/2026</td>
+                            <td>
+                                <button class="present-btn">Present</button>
+                                <button class="absent-btn">Absent</button>
+                            </td>
+                            <td>
+                                <button class="btn btn-primary btn-sm">Save</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Michael Lee</td>
+                            <td>04/12/2026</td>
+                            <td>
+                                <button class="present-btn">Present</button>
+                                <button class="absent-btn">Absent</button>
+                            </td>
+                            <td>
+                                <button class="btn btn-primary btn-sm">Save</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </body>
+</html>

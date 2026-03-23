@@ -1,0 +1,142 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="utf-8">
+    <title>Student List</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+
+        <style>
+
+                body {
+                    background: #f4f6fb;
+                    font-family: Segoe UI;
+                }
+
+                .sidebar {
+                    width: 230px;
+                    height: 100vh;
+                    background: white;
+                    position: fixed;
+                    border-right: 1px solid #e6e8ef;
+                }
+
+                .logo {
+                    font-size: 20px;
+                    font-weight: 600;
+                    padding: 20px;
+                }
+
+                .menu a {
+                    display: block;
+                    padding: 12px 20px;
+                    text-decoration: none;
+                    color: #555;
+                }
+
+                    .menu a.active {
+                        background: #e8f0ff;
+                        color: #3b82f6;
+                        border-radius: 8px;
+                        margin: 5px 10px;
+                    }
+
+                .main {
+                    margin-left: 240px;
+                    padding: 30px;
+                }
+
+                .table-box {
+                    background: white;
+                    padding: 20px;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+                }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <div class="sidebar">
+
+            <div class="logo">🎓 Edu E4</div>
+
+            <div class="menu">
+                <a href="/Dashboard">Dashboard</a>
+                <a href="/Attendance">Manage Attendance</a>
+                <a href="/Exam/Index">Create Exams</a>
+                <a class="active">View Student List</a>
+            </div>
+
+        </div>
+
+        <div class="main">
+
+            <h4 class="mb-4">Student List</h4>
+
+            <div class="table-box">
+
+                <table class="table">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Class</th>
+                            <th>Email</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>John Clark</td>
+                            <td>Grade 10</td>
+                            <td>john@email.com</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning">Edit</button>
+                                <button class="btn btn-sm btn-danger">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Sarah Brown</td>
+                            <td>Grade 10</td>
+                            <td>sarah@email.com</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning">Edit</button>
+                                <button class="btn btn-sm btn-danger">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Emma Davis</td>
+                            <td>Grade 9</td>
+                            <td>emma@email.com</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning">Edit</button>
+                                <button class="btn btn-sm btn-danger">Delete</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </body>
+</html>
